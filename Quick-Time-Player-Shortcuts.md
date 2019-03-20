@@ -69,5 +69,8 @@ Automatically improve the video and audio quality of the selected clip
 Shift-Command-E
 
 
+[Short Cut](https://shortcutworld.com/QuickTime-Player/mac/QuickTime-Player_Shortcuts)
+
+
 
 
